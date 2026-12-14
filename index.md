@@ -46,15 +46,15 @@ As someone who wants to pursue a career in network engineering or data center op
 
 The three artifacts I selected for my ePortfolio demonstrate my growth throughout the Computer Science program and showcase different areas of my technical knowledge.
 
-**Software Design and Engineering – Anniston Event Tracker**
+**Software Design and Engineering - Anniston Event Tracker**
 
 For this enhancement, I improved an Android application by implementing SHA-3 password hashing, improving input and date validation, and enhancing error handling. This artifact demonstrates my understanding of software development, application functionality, and secure coding practices.
 
-**Algorithms and Data Structures – Contact Service**
+**Algorithms and Data Structures - Contact Service**
 
 For this enhancement, I implemented alphabetical sorting and contact searching using Java collections and algorithms. I also developed additional JUnit tests to verify the new functionality. This artifact demonstrates my understanding of data structures, algorithm efficiency, and software testing.
 
-**Databases – Grazioso Salvare**
+**Databases - Grazioso Salvare**
 
 For this enhancement, I improved the security and reliability of my Python CRUD module by removing hardcoded database credentials, implementing environment variables, and improving input validation and error handling. Although I was unable to verify live database authentication due to no longer having access to the school's Codio environment, I was able to test input validation without a live database connection.
 
