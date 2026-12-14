@@ -76,7 +76,7 @@ I look forward to continuing my education, expanding my technical knowledge, and
 
 - [Original Artifact](AnnistonEventTracker.zip)
 - [Enhanced Artifact](AnnistonEventTracker_enhanced.zip)
-- [Enhancement Narrative](Module3_Enhancement_EventTracker.docx)
+- [Read Enhancement Narrative](event-tracker-narrative.html)
 
 ## Algorithms and Data Structures
 
@@ -84,7 +84,7 @@ I look forward to continuing my education, expanding my technical knowledge, and
 
 - [Original Artifact](ContactService.zip)
 - [Enhanced Artifact](ContactService_Enhanced.zip)
-- [Enhancement Narrative](Milestone_Two_ContactService_Enhancement.docx)
+- [Read Enhancement Narrative](contact-service-narrative.html)
 
 ## Databases
 
@@ -92,4 +92,4 @@ I look forward to continuing my education, expanding my technical knowledge, and
 
 - [Original Artifact](CRUD_Python_Module.zip)
 - [Enhanced Artifact](CRUD_Python_Module_Enhanced.zip)
-- [Enhancement Narrative](Module5_DatabaseEnhancement_Journal.docx)
+- [Read Enhancement Narrative](database-narrative.html)
