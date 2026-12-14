@@ -68,7 +68,7 @@ I look forward to continuing my education, expanding my technical knowledge, and
 
 ## Code Review
 
-[Watch My Code Review Video](code-review.mp4)
+[Watch My Code Review Video](code-reveiw.mp4)
 
 ## Software Design and Engineering
 
