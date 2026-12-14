@@ -74,22 +74,22 @@ I look forward to continuing my education, expanding my technical knowledge, and
 
 ### Anniston Event Tracker
 
-- Original Artifact
-- Enhanced Artifact
-- Enhancement Narrative
+- [Original Artifact](AnnistonEventTracker.zip)
+- [Enhanced Artifact](AnnistonEventTracker_enhanced.zip)
+- [Enhancement Narrative](Module3_Enhancement_EventTracker.docx)
 
 ## Algorithms and Data Structures
 
 ### Contact Service
 
-- Original Artifact
-- Enhanced Artifact
-- Enhancement Narrative
+- [Original Artifact](ContactService.zip)
+- [Enhanced Artifact](ContactService_Enhanced.zip)
+- [Enhancement Narrative](Milestone_Two_ContactService_Enhancement.docx)
 
 ## Databases
 
 ### Grazioso Salvare
 
-- Original Artifact
-- Enhanced Artifact
-- Enhancement Narrative
+- [Original Artifact](CRUD_Python_Module.zip)
+- [Enhanced Artifact](CRUD_Python_Module_Enhanced.zip)
+- [Enhancement Narrative](Module5_DatabaseEnhancement_Journal.docx)
